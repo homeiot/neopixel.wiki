@@ -1,4 +1,4 @@
-1. ## API 
+## API 
 
 ### GET /
 > return status
