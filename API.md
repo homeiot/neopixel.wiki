@@ -1,7 +1,8 @@
 ### GET /
 > return status
 
-#### Response
+- req = n/a
+- res = see below
 ```javascript
 {
   name: "neopixel",
