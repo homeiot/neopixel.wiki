@@ -1,5 +1,3 @@
-## API 
-
 ### GET /
 > return status
 
